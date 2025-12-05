@@ -1,0 +1,7 @@
+{
+  "name": "NeonFlash Photobooth",
+  "description": "A retro-futuristic photobooth experience with customizable filters, multi-shot sequences, and AI-powered vibe analysis.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
